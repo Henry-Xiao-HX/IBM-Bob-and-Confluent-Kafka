@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "confluent": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@confluentinc/mcp-confluent",
+        "--config",
+        "YOUR CONFIG FILE LOCATION"
+      ],
+      "alwaysAllow": [
+        "list-environments",
+        "list-clusters",
+        "list-topics",
+        "explain-disabled-tools",
+        "get-topic-config"
+      ]
+    }
+  }
+}
